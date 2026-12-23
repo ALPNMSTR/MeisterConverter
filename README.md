@@ -27,7 +27,7 @@ All necessary files can be found in the "production" folder. You can find the GP
 Then plug the converter into your PC, it should mount as an external USB storage device. Drag and drop the firmware into it. It will reboot, then follow the corresponding documentation.
 
 ## Who can build this? / license
-This design is licensed under the [OPEN COMMUNITY LICENSE](https://github.com/OpenCommunityLicence/OpenCommunityLicence).
+This design is licensed under the [OPEN COMMUNITY LICENSE v1](https://github.com/OpenCommunityLicence/OpenCommunityLicence/tree/v1). You can find the full text in [LICENSE](LICENSE).
 In short: you can use, modify and build it for non-commercial use. You can use, modify and build it for internal commercial use. You must NOT modify, build and sell it without my permission. I will grant this permission without any costs, I just want to know who is building and selling it and make an official list here.  
 
 ## Where can I buy this?
